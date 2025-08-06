@@ -1,0 +1,12 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">#546679</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:statusBarColor">#0B3A75</item>
+    </style>
+
+</resources>

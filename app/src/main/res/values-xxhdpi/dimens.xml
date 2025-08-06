@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="textFontsize">20dp</dimen>
+    <dimen name="widget_topImgHeight">28dp</dimen>
+    <dimen name="widget_topLogwidth">82dp</dimen>
+    <dimen name="widget_topRelativeHeigth">41dp</dimen>
+</resources>

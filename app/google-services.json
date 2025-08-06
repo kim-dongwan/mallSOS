@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632177110230",
+    "project_id": "subsitepush",
+    "storage_bucket": "subsitepush.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632177110230:android:444e7072093bc331faad77",
+        "android_client_info": {
+          "package_name": "com.handsos.mallSOS"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0R79qC4DhVGgVzpTPL806n4jcfLiu8MM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

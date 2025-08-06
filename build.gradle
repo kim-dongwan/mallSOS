@@ -1,0 +1,35 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+    // sdk변경에 따른 kotlin 버전 업데이트 (이승희)
+    ext.kotlin_version = '1.6.20'
+    repositories {
+        google()
+        jcenter()
+        
+    }
+    // gradle 및  라이브러리 업데이트 (이승희)
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.6.0'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath 'com.google.gms:google-services:4.4.2'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        jcenter()
+
+        
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+
+repositories {
+    mavenCentral()
+    google()
+}

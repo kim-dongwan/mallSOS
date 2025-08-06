@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HandMall</string>
+    <string name="defaultURL">http://mall.handsos.com</string>
+</resources>

@@ -1,0 +1,16 @@
+<!-- res/xml/network_security_config.xml -->
+<network-security-config>
+    <!-- 기본 설정 -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">handos.com</domain>
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
